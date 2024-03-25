@@ -18,7 +18,7 @@ The `BookmarkActions` class in PyTweetToolkit is dedicated to managing Twitter b
 - `get_bookmarks`: 500 actions per 15-minute window
 
 **Methods:**
-
+### Bookmark Tweet
 - **`bookmark_tweet(self, tweet_id: str) -> tweet_model.Tweet`**
   
   Bookmarks a specified tweet.
@@ -30,6 +30,7 @@ The `BookmarkActions` class in PyTweetToolkit is dedicated to managing Twitter b
 
 ---
 
+### Unbookmark Tweet
 - **`unbookmark_tweet(self, tweet_id: str) -> tweet_model.Tweet`**
   
   Removes a bookmark from a specified tweet.
@@ -41,6 +42,7 @@ The `BookmarkActions` class in PyTweetToolkit is dedicated to managing Twitter b
 
 ---
 
+### Get bookmarks
 - **`get_bookmarks(self, cursor: str = "") -> tuple[list[tweet_model.Tweet], str, str]`**
   
   Fetches a list of bookmarked tweets, with pagination support.
