@@ -1,5 +1,3 @@
-# Installation Guide
-
 Welcome to the PyTweetToolkit installation guide. Here, you'll find detailed instructions on how to install this library to start managing your Twitter interactions. PyTweetToolkit can be installed either from PyPI, which hosts the stable release, or directly from the GitHub repository for the latest development version.
 
 ## Prerequisites
