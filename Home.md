@@ -24,8 +24,8 @@ With PyTweetToolkit, you can:
 
 ## Getting Started
 
-Dive into PyTweetToolkit by visiting our [Installation](wiki-link-to-installation-page) page for setup instructions and the [Quick Start Guide](wiki-link-to-quick-start-guide) to begin posting your first tweet using the library.
+Dive into PyTweetToolkit by visiting our [Installation](Installation) page for setup instructions and the [Quick Start Guide](Quick-Start-Guide) to begin posting your first tweet using the library.
 
 ## Examples
 
-For practical applications and inspiration, explore our [Examples](wiki-link-to-examples-page) page.
+For practical applications and inspiration, explore our [Examples](Examples) page.
