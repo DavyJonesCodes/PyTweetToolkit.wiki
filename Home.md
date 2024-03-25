@@ -1,5 +1,3 @@
-# Welcome to PyTweetToolkit
-
 ## Introduction
 
 **PyTweetToolkit** is an intuitive and powerful Python library designed to simplify and automate interactions with Twitter. It serves as a versatile alternative to the official Twitter API, which can impose limitations unless you opt for paid access. Our toolkit provides a broad range of Twitter functionalities that are accessible and efficient, perfect for automating tasks and integrating Twitter functionality into Python projects.
