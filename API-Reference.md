@@ -8,7 +8,7 @@ This section of the documentation serves as a comprehensive guide to the classes
 
 # Classes
 
-## BookmarkActions API Reference
+## Bookmark Actions
 
 The `BookmarkActions` class in PyTweetToolkit is dedicated to managing Twitter bookmarks. This class allows users to bookmark tweets, remove bookmarks, and retrieve a list of bookmarked tweets using Twitter's GraphQL API. It inherits from an authentication base class for necessary credentials handling.
 
