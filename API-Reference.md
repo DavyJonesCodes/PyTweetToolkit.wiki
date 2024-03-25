@@ -13,13 +13,13 @@ This section of the documentation serves as a comprehensive guide to the classes
 
 The `BookmarkActions` class in PyTweetToolkit is dedicated to managing Twitter bookmarks. This class allows users to bookmark tweets, remove bookmarks, and retrieve a list of bookmarked tweets using Twitter's GraphQL API. It inherits from an authentication base class for necessary credentials handling.
 
-## Rate Limits
+### Rate Limits
 Please note the following rate limits for the methods in this class:
 - `bookmark_tweet`: 500 actions per 15-minute window
 - `unbookmark_tweet`: 500 actions per 15-minute window
 - `get_bookmarks`: 500 actions per 15-minute window
 
-## Methods
+### Methods
 
 ### `bookmark_tweet(self, tweet_id: str) -> tweet_model.Tweet`
 Bookmarks a specified tweet.
